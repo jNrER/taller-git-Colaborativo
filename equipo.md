@@ -1,6 +1,6 @@
 # Presentación del equipo
 
-## Integrante 1
+## Integrante JOHNER
 
 - Nombre:
 - Carrera o especialidad:
@@ -16,7 +16,7 @@ Escribe aquí una breve presentación personal.
 
 ---
 
-## Integrante 2
+## Integrante BRISSTEH
 
 - Nombre:
 - Carrera o especialidad:
